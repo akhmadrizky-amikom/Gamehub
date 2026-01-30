@@ -17,5 +17,3 @@ GameHub is a desktop application built using C# WinForms for managing games and 
 - .NET Framework
 - SQL Server (optional)
 
-## Author
-navinxqz
